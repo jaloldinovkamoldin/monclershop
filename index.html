@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MONCLER — Premium Fashion Store</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://moncler-cdn.thron.com">
+</head>
+<body>
+
+<header class="navbar">
+  <a class="logo" href="#home">MONCLER<span>.</span></a>
+
+  <nav id="navMenu">
+    <a href="#home">Bosh sahifa</a>
+    <a href="#products">Kolleksiya</a>
+    <a href="#products" data-nav-filter="kurtka">Kurtkalar</a>
+    <a href="#products" data-nav-filter="sviter">Sviterlar</a>
+    <a href="#products" data-nav-filter="bosh">Aksessuarlar</a>
+  </nav>
+
+  <div class="nav-actions">
+    <button class="icon-btn" id="themeBtn" aria-label="Rang rejimi">☾</button>
+    <button class="login-btn" id="loginBtn">Kirish</button>
+    <button class="cart-btn" id="cartBtn">Savatcha <span id="cartCount">0</span></button>
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menyu">☰</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-slides">
+      <div class="hero-slide active">
+        <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=2000&q=90"
+             alt="Qishki premium kurtka" onerror="this.src='https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=2000&q=85'">
+      </div>
+      <div class="hero-slide">
+        <img src="https://images.unsplash.com/photo-1544923246-77307dd654cb?auto=format&fit=crop&w=2000&q=90"
+             alt="Premium qishki kiyimlar">
+      </div>
+      <div class="hero-slide">
+        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=2000&q=90"
+             alt="Zamonaviy moda kolleksiyasi">
+      </div>
+    </div>
+
+    <div class="hero-shade"></div>
+
+    <div class="hero-content">
+      <span class="eyebrow">THE NEW COLLECTION</span>
+      <h1>BEYOND<br>THE ORDINARY</h1>
+      <p>Premium uslub. Zamonaviy ko‘rinish. Har bir fasl uchun kolleksiya.</p>
+      <a href="#products" class="primary-btn">Kolleksiyani ko‘rish <span>↗</span></a>
+    </div>
+
+    <div class="hero-bottom">
+      <div class="slider-buttons">
+        <button id="prevSlide" aria-label="Oldingi slayd">←</button>
+        <button id="nextSlide" aria-label="Keyingi slayd">→</button>
+      </div>
+      <div class="slider-progress">
+        <span id="slideCount">01</span>
+        <div class="progress-track"><div id="progressBar"></div></div>
+        <span>03</span>
+      </div>
+    </div>
+    <div class="hero-dots" id="heroDots"></div>
+  </section>
+
+  <section class="benefits">
+    <div><span>✦</span> PREMIUM STYLE</div>
+    <div><span>✦</span> NEW COLLECTION</div>
+    <div><span>✦</span> MODERN DESIGN</div>
+    <div><span>✦</span> EVERYDAY LUXURY</div>
+  </section>
+
+  <section class="collection" id="products">
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow dark-eyebrow">DISCOVER OUR SELECTION</span>
+        <h2>Tanlangan kolleksiya</h2>
+        <p>O‘zingizga mos uslubni tanlang.</p>
+      </div>
+      <span class="collection-count">01 — 20</span>
+    </div>
+
+    <div class="toolbar">
+      <div class="filter-list">
+        <button class="filter-btn active" data-filter="all">Barchasi</button>
+        <button class="filter-btn" data-filter="kurtka">Kurtkalar</button>
+        <button class="filter-btn" data-filter="palto">Paltolar</button>
+        <button class="filter-btn" data-filter="sviter">Sviterlar</button>
+        <button class="filter-btn" data-filter="futbolka">Futbolkalar</button>
+        <button class="filter-btn" data-filter="shim">Shimlar</button>
+        <button class="filter-btn" data-filter="bosh">Bosh kiyimlar</button>
+      </div>
+
+      <select id="sortSelect" aria-label="Saralash">
+        <option value="default">Saralash</option>
+        <option value="low">Arzonidan</option>
+        <option value="high">Qimmatidan</option>
+        <option value="name">Nom bo‘yicha</option>
+      </select>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+  </section>
+
+  <section class="editorial">
+    <div class="editorial-image">
+      <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=1200&q=85"
+           alt="Qishki kiyim uslubi">
+    </div>
+    <div class="editorial-text">
+      <span class="eyebrow">STYLE FOR EVERY SEASON</span>
+      <h2>Uslubingizni<br>yangi bosqichga olib chiqing.</h2>
+      <p>Qishki kurtkalardan tortib kundalik kiyimlargacha — o‘zingizga mos ko‘rinishni tanlang.</p>
+      <a href="#products" class="outline-btn">Mahsulotlarni ko‘rish ↗</a>
+    </div>
+  </section>
+
+  <section class="newsletter">
+    <span class="eyebrow">STAY IN STYLE</span>
+    <h2>Yangiliklardan xabardor bo‘ling</h2>
+    <p>Yangi kolleksiya va takliflar haqida ma’lumot oling.</p>
+    <form id="newsletterForm">
+      <input type="email" placeholder="Email manzilingiz" required>
+      <button type="submit">Obuna bo‘lish ↗</button>
+    </form>
+    <p id="newsletterMessage" class="form-message"></p>
+  </section>
+</main>
+
+<footer>
+  <a class="logo" href="#home">MONCLER<span>.</span></a>
+  <p>© 2026 MONCLER STORE — mustaqil demo loyiha.</p>
+  <a href="https://www.moncler.com/" target="_blank" rel="noopener">Rasmiy Moncler sayti ↗</a>
+</footer>
+
+<!-- Ro‘yxatdan o‘tish oynasi -->
+<div class="modal" id="registerModal">
+  <div class="modal-card">
+    <button class="modal-close" data-close="registerModal">×</button>
+    <span class="eyebrow dark-eyebrow">WELCOME</span>
+    <h2>Ro‘yxatdan o‘tish</h2>
+    <form id="registerForm">
+      <input type="text" placeholder="Ism familiyangiz" required>
+      <input type="email" placeholder="Email manzilingiz" required>
+      <input type="password" placeholder="Parol (kamida 6 belgi)" minlength="6" required>
+      <button class="primary-btn full-btn" type="submit">Hisob yaratish ↗</button>
+    </form>
+    <p id="registerMessage" class="form-message"></p>
+  </div>
+</div>
+
+<!-- Savatcha oynasi -->
+<div class="modal" id="cartModal">
+  <div class="modal-card cart-card">
+    <button class="modal-close" data-close="cartModal">×</button>
+    <span class="eyebrow dark-eyebrow">YOUR SELECTION</span>
+    <h2>Savatchangiz</h2>
+    <div id="cartItems"></div>
+    <div class="cart-total">
+      <span>Jami</span>
+      <strong id="cartTotal">$0</strong>
+    </div>
+    <button class="primary-btn full-btn" id="checkoutBtn">Buyurtma berish ↗</button>
+  </div>
+</div>
+
+<!-- Buyurtma oynasi -->
+<div class="modal" id="orderModal">
+  <div class="modal-card">
+    <button class="modal-close" data-close="orderModal">×</button>
+    <span class="eyebrow dark-eyebrow">CHECKOUT</span>
+    <h2>Buyurtma berish</h2>
+    <form id="orderForm">
+      <input id="customerName" type="text" placeholder="Ism familiyangiz" required>
+      <input id="customerPhone" type="tel" placeholder="Telefon raqamingiz" required>
+      <input id="customerAddress" type="text" placeholder="Yetkazib berish manzili" required>
+      <button class="primary-btn full-btn" type="submit">Buyurtmani tasdiqlash ↗</button>
+    </form>
+    <p id="orderMessage" class="form-message"></p>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
